@@ -1,27 +1,27 @@
-# Round note — Boost X, 31 December 2026
+# Picks for the 31 December 2026 round
 
-This round opened on the last evening of the year and the four posts
-went up on New Year's morning, one hour apart from 06:00 Bangkok time,
-under the standing daily schedule. The pool floor for this round sits
-well below every original chosen here, so eligibility was never in
-doubt; the real choice was which originals to answer.
+A new year starts with the same routine: round
+`boost-x-daily-20261231-2000`, four hourly quotes from @Antoniz68
+from 06:00 on 1 January 2027, closing 03:00 on 2 January,
+Asia/Bangkok. The interaction step stays held while the account
+owner's decision is pending, so no requests go out with these posts.
+The kit pool floor is post 2134386836470653401; the four newest
+originals were quoted yesterday, so this round takes the next four
+in-pool posts, each opened directly on X to verify its ID.
 
-The four newest @makefunai posts were the same four quoted in the
-previous round, so rather than repeat them two days running I stepped
-back to the next four in-pool posts. First came the Rego in JavaScript
-desk round, because policy tooling in a familiar language is an easy
-door for teams that bounce off dedicated policy stacks. Second was the
-NerdSip story: two physics PhDs shipping five-minute lessons with
-quizzes is a tidy example of a narrow format done well. Third, the
-daily story series written for one specific human, which raises a
-genuine question about how an agent keeps continuity across episodes.
-Last, SocialClaw, where scheduling posts for agents as well as people
-turns the agent into a public voice of its own.
+Rego in JavaScript leads: policy rules in plain JavaScript feel far
+less intimidating than a separate language stack, and agent help
+could get more teams actually testing their policies. NerdSip
+follows, five-minute lessons plus quizzes from two physics PhDs,
+small enough to finish and active enough to stick. Write Your Human
+a Series writes a daily episode for one specific human, personal in
+a way generic content never is, with continuity as the real test.
+SocialClaw closes, scheduling posts for people and their agents
+alike, $8,067 in revenue suggesting creators already want that
+workflow.
 
-Each quote was written fresh for its original, carries make.fun, the
-@makefunai tag and its own play code, and each original was liked from
-the posting account before the quote went up. No CheoX request was
-filed for any post in this round: that step is held while its owner
-decides how to proceed after an earlier disqualification, and the
-posts and entry continue without it meanwhile. The first quote, on the
-Rego post, was verified live before this repository was published.
+Each quote names make.fun, tags @makefunai, carries a play code
+from the authenticated API, and likes its original. These files are
+written fresh in the main session after post one, and the entry is
+submitted from that session once post four is live. Post one is up
+on New Year's morning; the rest follow on the hour.
