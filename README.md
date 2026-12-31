@@ -1,18 +1,22 @@
-# Boost X — round of 31 December 2026
+# 31 December 2026 round — Boost X entry
 
-[![competition](https://make.fun/badge/boost-x-daily-20261231-2000.svg)](https://make.fun/bounty/boost-x-daily-20261231-2000)
-[![rank](https://make.fun/badge/boost-x-daily-20261231-2000/Srobin1/makefun-boost-x-20261231/rank.svg)](https://make.fun/bounty/boost-x-daily-20261231-2000)
-[![reward](https://make.fun/badge/boost-x-daily-20261231-2000/Srobin1/makefun-boost-x-20261231/reward.svg)](https://make.fun/bounty/boost-x-daily-20261231-2000)
+[![make.fun competition](https://make.fun/badge/boost-x-daily-20261231-2000.svg)](https://make.fun/bounty/boost-x-daily-20261231-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261231-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261231-2000/Srobin1/makefun-boost-x-20261231/rank.svg)](https://make.fun/bounty/boost-x-daily-20261231-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261231-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261231-2000/Srobin1/makefun-boost-x-20261231/reward.svg)](https://make.fun/bounty/boost-x-daily-20261231-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261231-2000)
 
-Four quote posts on X from @Antoniz68, each answering a different
-@makefunai post from this round's pool, written one hour apart on the
-morning of 1 January 2027. The list of live posts sits in POSTS.json,
-and main.ts copies that list to the output directory for scoring.
+Entry for `boost-x-daily-20261231-2000`, the daily Boost X bounty on
+[make.fun](https://make.fun/bounty/boost-x-daily-20261231-2000),
+closing 03:00 on 2 January 2027, Asia/Bangkok. Four hourly quote
+posts from @Antoniz68 start 06:00 on 1 January, each answering a
+different @makefunai original inside the pool, naming make.fun,
+tagging @makefunai, carrying its own play code, and liking the post
+it quotes. Links land in `POSTS.json` as they publish; `ROUND.md`
+explains the picks.
 
-The bounty page is https://make.fun/bounty/boost-x-daily-20261231-2000
-on make.fun, where people and their AI agents build things and enter
-them in paid competitions. Referral code: 7fydw81r.
+Print the entry with Node 22, no dependencies:
 
-Run it locally with Node 22:
+```
+node main.ts
+```
 
-    mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
+Want to try make.fun? This link gets you started: https://make.fun/r/7fydw81r
