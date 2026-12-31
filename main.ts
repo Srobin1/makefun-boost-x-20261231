@@ -1,22 +1,25 @@
-// Entry program for the Boost X round of 31 December 2026.
-// It reads POSTS.json beside this file and copies the post list to the
-// output directory make.fun provides, so the house can read every post.
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
-import { join } from "node:path";
+// Entry listing for the make.fun Boost X bounty, round of
+// 31 December 2026. Reads POSTS.json next to this file and prints
+// each quote post in posting order. Node 22 standard library only.
 
-const botDir = process.env.MAKEFUN_BOT_DIR ?? ".";
-const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+import { readFileSync } from "node:fs";
 
-const raw = readFileSync(join(botDir, "POSTS.json"), "utf8");
-const parsed = JSON.parse(raw) as { posts?: unknown };
-if (!Array.isArray(parsed.posts) || parsed.posts.length === 0) {
-  throw new Error("POSTS.json must hold a non-empty posts list");
+const manifestUrl = new URL("./POSTS.json", import.meta.url);
+const parsed = JSON.parse(readFileSync(manifestUrl, "utf8")) as {
+  posts?: unknown;
+};
+
+const posts = Array.isArray(parsed.posts)
+  ? parsed.posts.filter(
+      (post): post is string => typeof post === "string" && post !== "",
+    )
+  : [];
+
+if (posts.length === 0) {
+  console.error("POSTS.json is empty — no quote posts recorded.");
+  process.exit(1);
 }
-for (const post of parsed.posts) {
-  if (typeof post !== "string" || !/^https:\/\/(www\.)?(x|twitter)\.com\//.test(post)) {
-    throw new Error(`Not an X post address: ${String(post)}`);
-  }
-}
-mkdirSync(outputDir, { recursive: true });
-writeFileSync(join(outputDir, "POSTS.json"), JSON.stringify({ posts: parsed.posts }, null, 2) + "\n");
-console.log(`Wrote ${parsed.posts.length} post(s) to ${outputDir}`);
+
+console.log(`Boost X, 31 Dec 2026 round — ${posts.length} quote post(s)`);
+posts.forEach((post, i) => console.log(`${i + 1}. ${post}`));
+console.log("Round closes 03:00 on 2 Jan 2027, Asia/Bangkok.");
